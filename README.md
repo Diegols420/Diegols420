@@ -4,6 +4,10 @@
 <h3 align="center">Estudiante de Ing. de Sistemas · Lima, Perú 🇵🇪</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&width=500&lines=Estudiante+de+Ing.+de+Sistemas;Apasionado+por+el+desarrollo+web;Buscando+mi+primera+oportunidad" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/diego-lamas-solorzano-9209b5236/">
     <img src="https://img.shields.io/badge/LinkedIn-Diego%20Lamas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -65,11 +69,6 @@ Soy estudiante de **Ingeniería de Sistemas en la UTP (Lima, Perú)**, apasionad
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diegols420&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegols420&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Diegols420&theme=tokyonight&hide_border=true" />
