@@ -56,19 +56,23 @@ Soy estudiante de **Ingeniería de Sistemas en la UTP (Lima, Perú)**, apasionad
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [📦 CompuCero](https://github.com/Diegols420/CompuCero) | E-Commerce de hardware y componentes de PC con catálogo y carrito de compras | HTML, CSS |
-| [🔒 Network Security Labs](https://github.com/Diegols420/Network-Security-Engineering-Labs) | Laboratorios de infraestructura de redes y seguridad en entornos empresariales | Networking, Cisco |
-| [☕ OOP Java Labs](https://github.com/Diegols420/Object-Oriented-Programming-Java-Labs) | Laboratorios de POO: herencia, polimorfismo, abstracción y patrones | Java |
-| [🌐 Network Data Communication](https://github.com/Diegols420/Network-Engineering-Data-Communication) | Implementaciones de infraestructura de red, protocolos y segmentación de redes | Networking |
-| [⚽ CR7 Legacy](https://github.com/Diegols420/cr7legacy) | Sitio web sobre el legado deportivo y trayectoria de Cristiano Ronaldo | HTML, CSS |
+| [CompuCero](https://github.com/Diegols420/CompuCero) | E-Commerce de hardware y componentes de PC con catálogo y carrito de compras | HTML, CSS |
+| [Network Security Labs](https://github.com/Diegols420/Network-Security-Engineering-Labs) | Laboratorios de infraestructura de redes y seguridad en entornos empresariales | Networking, Cisco |
+| [OOP Java Labs](https://github.com/Diegols420/Object-Oriented-Programming-Java-Labs) | Laboratorios de POO: herencia, polimorfismo, abstracción y patrones | Java |
+| [Network Data Communication](https://github.com/Diegols420/Network-Engineering-Data-Communication) | Implementaciones de infraestructura de red, protocolos y segmentación de redes | Networking |
+| [CR7 Legacy](https://github.com/Diegols420/cr7legacy) | Sitio web sobre el legado deportivo y trayectoria de Cristiano Ronaldo | HTML, CSS |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diegols420&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegols420&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Diegols420&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegols420&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Diegols420&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
